@@ -1,5 +1,6 @@
 idea
 1. Driving
+
 **MOTIVATION**: The most important thing for a driver to drive is vision. 
 In Korea, a driving education system exists for those who have just started driving or have not driven for a long time. 
 However, even veteran educators cannot check the driver's vision every time. 
@@ -12,6 +13,7 @@ Therefore, it is intended to develop a process that prevents accidents and provi
 **MAIN TECHNOLOGY**: Visual Tracking Modeling
 
 2. Healthcare
+
 **MOTIVATION**: As the importance of health increases and "body profiles" in their 20s and 30s become more popular, the importance and interest of exercise is increasing. 
 However, the gym is a burdensome and difficult place for beginners. 
 Therefore, we would like to create a "personal fitness trainer" app that uses mobile accessibility to feedback users on their exercise posture and leads them to what additional exercise is needed.
