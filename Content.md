@@ -30,5 +30,13 @@ Cause of problem: Because similarity is measured based on real time, accuracy is
 * L2 Generalize : For images or images, the length of the joint varies depending on the distance between the user and the camera. So we need to normalize those two-dimensional coordinates. Therefore, we want to normalize the coordinates of the joints estimated by L2 normalization. This normalization means that all the distance values of the vectors are standardized to L2 Norm = 1, i.e., the total distance measured by Euclidean distance of 1.
 <img width="881" alt="image" src="https://user-images.githubusercontent.com/39113029/172338730-226ae6be-8032-4d48-b7c7-bd5ff5a21321.png">
 
-**Development** : 
-Joint Judgment Modeling
+#DEVELOPMENT PLAN
+
+* Main process 1: The similarity is precisely measured using a joint structure using pose estimation. Based on the measured similarity, exercise or posture is recommended. As a result, it helps users to exercise effectively.
+* Main Process 2: Using the joint structure using pose estimation, the difference in the position of the joint or the difference in the horizontal and vertical angles is estimated. The difference means joint imbalance, so exercise or posture is recommended to relieve it.
+
+* Platform: 
+Server: Local server using Python flask is built and tested. In the corresponding process, the model is driven by the server and calculates using an image or picture input from the client application.
+
+Client: A camera is needed and a mobile application is being developed for commercialization. Therefore, the client platform will use an Android studio for the mobile base.
+<img width="1224" alt="image" src="https://user-images.githubusercontent.com/39113029/172342302-4c6cfcad-0e4c-4041-bdc4-2a20a702316a.png">
