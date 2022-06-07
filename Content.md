@@ -1,4 +1,4 @@
-# Project : doThis!
+# INTRODUCTION
 
 **MOTIVATION**: 
 1. As the importance of health increases and "body profiles" in their 20s and 30s become more popular, the importance and interest of exercise is increasing. 
