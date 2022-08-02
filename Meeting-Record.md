@@ -7,3 +7,9 @@
 * Model - posenet (JS, python) / openpose (python)
 * Server - Flask (Json form)
 * App - Google Login
+
+***
+### 22.08.09
+* 
+* 
+* 
