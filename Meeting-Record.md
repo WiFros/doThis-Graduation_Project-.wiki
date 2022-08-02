@@ -1,9 +1,9 @@
 ### * 22.07.24
-Model - Finding similarity measurement model
-Server - Server(Flask) implementaion
-App - Prototype development
+1. Model - Finding similarity measurement model
+2. Server - Server(Flask) implementaion
+3. App - Prototype development
 
 ### * 22.08.02
-Model - posenet (JS, python) / openpose (python)
-Server - flask
-App - Google Login
+1. Model - posenet (JS, python) / openpose (python)
+2. Server - flask
+3. App - Google Login
