@@ -31,7 +31,9 @@ x, y and z: Real-world 3D coordinates in meters with the origin at the center be
 <img width="881" alt="image" src="https://user-images.githubusercontent.com/39113029/172338705-5e3f436b-b898-4b12-bc29-730f9c32a949.png">
 
 
+
 #DEVELOPMENT PLAN
+
 
 * Main process 1: 
 1. User selects exercise
@@ -46,8 +48,10 @@ Storage
 
 * Main Process 2: Using the joint structure using pose estimation, the difference in the position of the joint or the difference in the horizontal and vertical angles is estimated. The difference means joint imbalance, so exercise or posture is recommended to relieve it.
 
-* Platform: 
-Server: Local server using Python flask is built and tested. In the corresponding process, the model is driven by the server and calculates using an image or picture input from the client application.
 
-Client: A camera is needed and a mobile application is being developed for commercialization. Therefore, the client platform will use an Android studio for the mobile base.
+* Platform: 
+
+  - Server: Local server using Python flask is built and tested. In the corresponding process, the model is driven by the server and calculates using an image or picture input from the client application.
+
+  - Client: A camera is needed and a mobile application is being developed for commercialization. Therefore, the client platform will use an Android studio for the mobile base.
 <img width="1224" alt="image" src="https://user-images.githubusercontent.com/39113029/172342302-4c6cfcad-0e4c-4041-bdc4-2a20a702316a.png">
