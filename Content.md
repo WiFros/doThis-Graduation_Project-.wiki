@@ -26,9 +26,8 @@ Cause of problem: Because similarity is measured based on real time, accuracy is
 - MediaPipe Pose real-world 3D coordinates.
 x, y and z: Real-world 3D coordinates in meters with the origin at the center between hips.
 ![image](https://user-images.githubusercontent.com/101612514/207499030-c3d6c60f-7ac9-4b47-a8ff-16dee0b36e19.png)
-<img width="890" alt="image" src="https://mediapipe.dev/images/mobile/pose_classification_pushups_and_squats.gif">
 
-* Consine Similarity : An algorithm was needed to measure similarity, and the algorithm tries to use the cosine similarity method. Cosine similarity refers to the degree of similarity between vectors that are measured using cosine angles at the angle of the vector for the element. If the vectors are the same, they have 0 if they are equal to 1, 90 degrees, and -1 if they are completely opposite. The reason for using this similarity scheme is that the resulting value from the motion estimation is the coordinate value on the two-dimensional plane, which is easy to calculate the vector.
+* (Consine Similarity) : An algorithm was needed to measure similarity, and the algorithm tries to use the cosine similarity method. Cosine similarity refers to the degree of similarity between vectors that are measured using cosine angles at the angle of the vector for the element. If the vectors are the same, they have 0 if they are equal to 1, 90 degrees, and -1 if they are completely opposite. The reason for using this similarity scheme is that the resulting value from the motion estimation is the coordinate value on the two-dimensional plane, which is easy to calculate the vector.
 <img width="881" alt="image" src="https://user-images.githubusercontent.com/39113029/172338705-5e3f436b-b898-4b12-bc29-730f9c32a949.png">
 
 
